@@ -1,0 +1,28 @@
+# Sample FFmpeg Input File Format
+# This file shows the format used to list images for FFmpeg video generation
+# Each image entry consists of two lines:
+#   1. file 'path/to/image.jpg'
+#   2. duration [seconds]
+#
+# IMPORTANT: Replace 'static/X.jpg' with your actual image filenames
+# Example: If your images are named 'sunset.jpg', 'beach.jpg', 'mountain.jpg'
+# Replace the paths accordingly:
+#   file 'user_uploads/[uuid]/sunset.jpg'
+#   duration 2
+#   file 'user_uploads/[uuid]/beach.jpg'
+#   duration 3
+#   etc.
+#
+# Note: The application automatically generates this format when you upload images
+# This file is just a reference example for manual FFmpeg operations
+
+file 'static/1.jpg'
+duration 2
+file 'static/2.jpg'
+duration 2
+file 'static/3.jpg'
+duration 2
+file 'static/4.jpg'
+duration 2
+file 'static/5.jpg'
+duration 2

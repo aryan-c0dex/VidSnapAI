@@ -1,0 +1,1 @@
+ffmpeg -f concat -safe 0 -i user_uploads/0308b28f-0b45-11f1-948d-fbe4baadcc52/input.txt -i user_uploads/0308b28f-0b45-11f1-948d-fbe4baadcc52/3.mp3 -vf "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black" -c:v libx264 -c:a aac -shortest -r 30 -pix_fmt yuv420p static/reels/0308b28f-0b45-11f1-948d-fbe4baadcc52.mp4
